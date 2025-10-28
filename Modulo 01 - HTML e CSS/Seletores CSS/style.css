@@ -1,0 +1,38 @@
+main {
+    width: 50w;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+#título1 {
+    color: crimson;
+    background-color: rgba(114, 4, 26, 0.767);
+}
+
+.texto-título1 {
+    color: brown;
+    background-color: rgba(165, 42, 42, 0.377);
+}
+
+#título2 {
+    color: darkblue;
+    background-color: rgba(34, 34, 194, 0.767);
+}
+
+.texto-título2 {
+    color: rgba(63, 20, 104, 0.808);
+    background-color: rgba(137, 43, 226, 0.603);
+}
+
+#título3 {
+    color: rgb(216, 157, 8);
+    background-color: rgba(255, 166, 0, 0.658);
+}
+
+.texto-título3 {
+    color: rgb(235, 82, 12);
+    background-color: rgba(184, 87, 23, 0.637);
+}
